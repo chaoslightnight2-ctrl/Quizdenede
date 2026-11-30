@@ -29,6 +29,32 @@
       "source_headline": null,
       "audience_bucket": "nature",
       "hook_style": "question_first",
+      "run_id": "46504968170",
+      "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "video_id": "inOr5jF_bXc",
+      "youtube_url": "https://youtu.be/inOr5jF_bXc",
+      "publish_at_local": "2026-12-01T21:00:00+03:00",
+      "publish_at_utc": "2026-12-01T18:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "private_recovery": false,
+      "index": 2,
+      "title": "Tıpta sık kullanılan bir tedavi yöntemi nedir?",
+      "narration": "Tıpta sık kullanılan bir tedavi yöntemi nedir Doğru cevap cerrahi Cerrahi hastalıkların tedavisinde fiziksel müdahale sağlayarak iyileşmeyi destekler Zekanı Test Et kanalına abone ol",
+      "description": "Tıpta sık kullanılan bir tedavi yöntemi nedir?\ncerrahi Cerrahi hastalıkların tedavisinde fiziksel müdahale sağlayarak iyileşmeyi destekler\n\nTahminini yorumlara yaz\n\n#shorts #sağlık #tedavi",
+      "visual_query": "surgical scalpel tool",
+      "tags": [
+        "Zekanı Test Et",
+        "zeka sorusu",
+        "mantık sorusu",
+        "dikkat testi",
+        "bilmece"
+      ],
+      "video_path": "output/short_2.mp4",
+      "source_headline": null,
+      "audience_bucket": "other",
+      "hook_style": "question_first",
       "run_id": "46504968170"
     }
   ],
