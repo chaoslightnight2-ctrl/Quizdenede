@@ -3,7 +3,7 @@
   "selected_news": [
     {
       "title": "Hangi hayvan grubu dış iskeletle desteklenir?",
-      "summary": "Sorunun cevabı ve kısa açıklaması aynı videoda verilir",
+      "summary": "Hangi hayvan grubu dış iskeletle desteklenir?\nArthropodlar ve çoğu yumuşakçalar Bu hayvanlar sert dış kabukları sayesinde şekillerini korur\n\nTahminini yorumlara yaz\n\n#shorts #biyoloji #iskelet",
       "url": "quizdenede://db07bdbe5192c4d275edf9acea390fb2304f6b77",
       "query": "Hayvan iskeletleri",
       "source": "Groq Brain Teaser",
@@ -34,7 +34,59 @@
       "audience_bucket": "nature",
       "spoken_text": "Hangi hayvan grubu dış iskeletle desteklenir Doğru cevap Arthropodlar ve çoğu yumuşakçalar Bu hayvanlar sert dış kabukları sayesinde şekillerini korur Zekanı Test Et kanalına abone ol",
       "tts_text": "Hangi hayvan grubu dış iskeletle desteklenir. Doğru cevap Arthropodlar ve çoğu yumuşakçalar. Bu hayvanlar sert dış kabukları sayesinde şekillerini korur. Zekanı Test Et kanalına abone ol.",
-      "script": "Hangi hayvan grubu dış iskeletle desteklenir Doğru cevap Arthropodlar ve çoğu yumuşakçalar Bu hayvanlar sert dış kabukları sayesinde şekillerini korur Zekanı Test Et kanalına abone ol"
+      "script": "Hangi hayvan grubu dış iskeletle desteklenir Doğru cevap Arthropodlar ve çoğu yumuşakçalar Bu hayvanlar sert dış kabukları sayesinde şekillerini korur Zekanı Test Et kanalına abone ol",
+      "scheduled_slot": "19:00",
+      "audio_path": "output/voiceover_1.mp3",
+      "background_path": "output/background_1.mp4",
+      "video_path": "output/short_1.mp4",
+      "youtube_tags": [
+        "Zekanı Test Et",
+        "zeka sorusu",
+        "mantık sorusu",
+        "dikkat testi",
+        "bilmece"
+      ],
+      "video_id": "cviaBW_br3s",
+      "youtube_url": "https://youtu.be/cviaBW_br3s",
+      "publish_at_local": "2026-12-01T19:00:00+03:00",
+      "publish_at_utc": "2026-12-01T16:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "private_recovery": false
+    },
+    {
+      "title": "Tıpta sık kullanılan bir tedavi yöntemi nedir?",
+      "summary": "Sorunun cevabı ve kısa açıklaması aynı videoda verilir",
+      "url": "quizdenede://930d073ec1c38cbab09c7141825af2fd1fc7745a",
+      "query": "tıp",
+      "source": "Groq Brain Teaser",
+      "published_at": "2026-11-30T23:26:08.020495+03:00",
+      "fingerprint": "930d073ec1c38cbab09c7141825af2fd1fc7745a",
+      "quiz": {
+        "id": "930d073ec1c38cbab09c7141825af2fd1fc7745a",
+        "topic": "tıp",
+        "question": "Tıpta sık kullanılan bir tedavi yöntemi nedir?",
+        "answer": "cerrahi",
+        "explanation": "Cerrahi hastalıkların tedavisinde fiziksel müdahale sağlayarak iyileşmeyi destekler",
+        "visual_query": "surgical scalpel tool",
+        "source_id": "18957",
+        "hashtags": [
+          "sağlık",
+          "tedavi"
+        ],
+        "reference_source": {
+          "id": "18957",
+          "title": "Medicine",
+          "url": "https://en.wikipedia.org/wiki/Medicine",
+          "text": "Medicine is the science and practice of caring for patients, managing the diagnosis, prognosis, prevention, treatment and palliation of their injury or disease, while promoting their health. Medicine encompasses a variety of health care practices which evolved to maintain and restore health through the prevention and treatment of illness and infection. Contemporary medicine applies biomedical sciences, biomedical research, genetics, and medical technology to diagnose, treat, and prevent injury and disease, typically through various pharmaceuticals or surgery, but also through therapies such as psychotherapy, external splints and traction, medical devices, biologics, and ionizing radiation, amongst others. Medicine has been practiced since prehistoric times, and for most of this time it was an art (an area of creativity and skill), frequently having connections to the religious and philosophical beliefs of local culture. For example, a medicine man would apply herbs and say prayers for healing, or an ancient philosopher and physician would apply bloodletting according to the theories of humorism, or the four humors. In recent centuries, since the advent of modern science, most medicine has become a combination of art and science (both basic and applied, under the umbrella of medical science). For example, while stitching technique for sutures is an art learned through practice, science provides knowledge of what happens at the cellular and molecular level in the tissues being stitched. Prescientific forms of medicine, now known as traditional medicine or folk medicine, remain commonly used in the absence of scientific medicine and are thus called alternative medicine."
+        }
+      },
+      "generation_mode": "prompt_first_v1",
+      "question_text": "Tıpta sık kullanılan bir tedavi yöntemi nedir",
+      "hook_style": "question_first",
+      "audience_bucket": "other",
+      "spoken_text": "Tıpta sık kullanılan bir tedavi yöntemi nedir Doğru cevap cerrahi Cerrahi hastalıkların tedavisinde fiziksel müdahale sağlayarak iyileşmeyi destekler Zekanı Test Et kanalına abone ol",
+      "tts_text": "Tıpta sık kullanılan bir tedavi yöntemi nedir. Doğru cevap cerrahi. Cerrahi hastalıkların tedavisinde fiziksel müdahale sağlayarak iyileşmeyi destekler. Zekanı Test Et kanalına abone ol.",
+      "script": "Tıpta sık kullanılan bir tedavi yöntemi nedir Doğru cevap cerrahi Cerrahi hastalıkların tedavisinde fiziksel müdahale sağlayarak iyileşmeyi destekler Zekanı Test Et kanalına abone ol"
     }
   ]
 }
