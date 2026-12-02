@@ -1,32 +1,13 @@
 {
-  "source_run": "46619671256",
-  "verified_at": "2026-12-01T09:51:33.343855+00:00",
-  "videos": [
-    {
-      "index": 1,
-      "video_id": "RCmrZLnTwTE",
-      "youtube_url": "https://youtu.be/RCmrZLnTwTE",
-      "title": "Britanya Adalarında en yüksek dağın yüksekliği kaç metredir?",
-      "narration": "Britanya Adalarında en yüksek dağın yüksekliği kaç metredir Doğru cevap bir bin dört yüz kırk beş metre Bu da Britanya Adaları içinde en yüksek zirvedir Zekanı Test Et kanalına abone ol",
-      "publish_at": "2026-12-01T20:00:00Z",
-      "upload_status": "api_insert_confirmed",
-      "processing_status": "readback_scope_unavailable",
-      "publication_status": "scheduled_wait",
-      "media_check": {
-        "duration": 17.966667,
-        "width": 1080,
-        "height": 1920,
-        "audio_codec": "aac"
-      },
-      "preview": "maintenance/previews/RCmrZLnTwTE.jpg"
-    }
-  ],
+  "source_run": "46811318795",
+  "verified_at": "2026-12-02T04:40:36.144379+00:00",
+  "videos": [],
   "errors": [],
-  "accepted_count": 1,
+  "accepted_count": 0,
   "processed_count": 0,
   "complete": false,
   "generation_errors": [],
-  "target_count": 1,
+  "target_count": 3,
   "published_count": 0,
-  "accepted_complete": true
+  "accepted_complete": false
 }
