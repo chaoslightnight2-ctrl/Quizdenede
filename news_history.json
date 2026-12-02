@@ -2754,6 +2754,25 @@
       "audience_bucket": "other",
       "hook_style": "question_first",
       "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "title": "Númenor Orta Dünyada hangi denizde bulunuyordu?",
+      "summary": "Númenor Orta Dünyada hangi denizde bulunuyordu?\nBüyük Deniz Númenor Belegaer adlı büyük denizde Aman ve Orta Dünya arasında konumlanmıştı\n\nTahminini yorumlara yaz\n\n#shorts #coğrafya #mitoloji",
+      "url": "quizdenede://3e9e386b1e9537f28ea783321f852e6b37ea9bd2",
+      "source": "Groq Brain Teaser",
+      "published_at": "2026-12-02T19:42:08.139276+03:00",
+      "fingerprint": "3e9e386b1e9537f28ea783321f852e6b37ea9bd2",
+      "viral_score": null,
+      "scheduled_slot": "21:00",
+      "youtube_url": "https://youtu.be/akwcqkQmIxA",
+      "processed_at": "2026-12-02T19:42:31.406427+03:00",
+      "video_id": "akwcqkQmIxA",
+      "publish_at_local": "2026-12-02T21:00:00+03:00",
+      "publish_at_utc": "2026-12-02T18:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "private_recovery": false,
+      "audience_bucket": "nature",
+      "hook_style": "question_first"
     }
   ],
   "processed_questions": [
@@ -4517,6 +4536,17 @@
       "used_at": "2026-12-01T12:50:33.444312+03:00",
       "youtube_url": "https://youtu.be/RCmrZLnTwTE",
       "video_id": "RCmrZLnTwTE"
+    },
+    {
+      "id": "3e9e386b1e9537f28ea783321f852e6b37ea9bd2",
+      "topic": "Orta Dünya coğrafyası",
+      "source_id": "46503631",
+      "question": "Númenor Orta Dünyada hangi denizde bulunuyordu?",
+      "answer": "Büyük Deniz",
+      "explanation": "Númenor Belegaer adlı büyük denizde Aman ve Orta Dünya arasında konumlanmıştı",
+      "used_at": "2026-12-02T19:42:31.406474+03:00",
+      "youtube_url": "https://youtu.be/akwcqkQmIxA",
+      "video_id": "akwcqkQmIxA"
     }
   ]
 }
