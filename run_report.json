@@ -1,38 +1,10 @@
 {
-  "run_id": "46619671256",
-  "generated_at": "2026-12-01T12:48:55.875467+03:00",
-  "target_count": 1,
+  "run_id": "46811318795",
+  "generated_at": "2026-12-02T07:39:16.636246+03:00",
+  "target_count": 3,
   "dry_run": false,
   "private_recovery": false,
-  "complete": true,
-  "videos": [
-    {
-      "video_id": "RCmrZLnTwTE",
-      "youtube_url": "https://youtu.be/RCmrZLnTwTE",
-      "publish_at_local": "2026-12-01T23:00:00+03:00",
-      "publish_at_utc": "2026-12-01T20:00:00Z",
-      "upload_status": "api_insert_confirmed",
-      "private_recovery": false,
-      "index": 1,
-      "title": "Britanya Adalarında en yüksek dağın yüksekliği kaç metredir?",
-      "narration": "Britanya Adalarında en yüksek dağın yüksekliği kaç metredir Doğru cevap bir bin dört yüz kırk beş metre Bu da Britanya Adaları içinde en yüksek zirvedir Zekanı Test Et kanalına abone ol",
-      "description": "Britanya Adalarında en yüksek dağın yüksekliği kaç metredir?\nbir bin dört yüz kırk beş metre Bu da Britanya Adaları içinde en yüksek zirvedir\n\nTahminini yorumlara yaz\n\n#shorts #dağlar #yükseklik",
-      "visual_query": "ben nevis mountain",
-      "tags": [
-        "Zekanı Test Et",
-        "zeka sorusu",
-        "mantık sorusu",
-        "dikkat testi",
-        "bilmece"
-      ],
-      "video_path": "output/short_1.mp4",
-      "source_headline": null,
-      "audience_bucket": "other",
-      "hook_style": "question_first",
-      "run_id": "46619671256",
-      "processing_status": "readback_scope_unavailable"
-    }
-  ],
-  "errors": [],
-  "daily_existing_count": 2
+  "complete": false,
+  "videos": [],
+  "errors": []
 }
