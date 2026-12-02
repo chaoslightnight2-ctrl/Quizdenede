@@ -1,9 +1,28 @@
 {
-  "source_run": "46811318795",
-  "verified_at": "2026-12-02T04:40:36.144379+00:00",
-  "videos": [],
+  "source_run": "46927119019",
+  "verified_at": "2026-12-02T16:56:21.439590+00:00",
+  "videos": [
+    {
+      "index": 1,
+      "video_id": "akwcqkQmIxA",
+      "youtube_url": "https://youtu.be/akwcqkQmIxA",
+      "title": "Númenor Orta Dünyada hangi denizde bulunuyordu?",
+      "narration": "Númenor Orta Dünyada hangi denizde bulunuyordu Doğru cevap Büyük Deniz Númenor Belegaer adlı büyük denizde Aman ve Orta Dünya arasında konumlanmıştı Zekanı Test Et kanalına abone ol",
+      "publish_at": "2026-12-02T18:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "processing_status": "readback_scope_unavailable",
+      "publication_status": "scheduled_wait",
+      "media_check": {
+        "duration": 18.1,
+        "width": 1080,
+        "height": 1920,
+        "audio_codec": "aac"
+      },
+      "preview": "maintenance/previews/akwcqkQmIxA.jpg"
+    }
+  ],
   "errors": [],
-  "accepted_count": 0,
+  "accepted_count": 1,
   "processed_count": 0,
   "complete": false,
   "generation_errors": [],
