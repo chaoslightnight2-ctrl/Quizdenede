@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-01T12:48:55.875467+03:00",
+  "generated_at": "2026-12-02T19:37:50.625335+03:00",
   "videos": [
     {
-      "video_id": "RCmrZLnTwTE",
-      "youtube_url": "https://youtu.be/RCmrZLnTwTE",
-      "publish_at_local": "2026-12-01T23:00:00+03:00",
-      "publish_at_utc": "2026-12-01T20:00:00Z",
+      "video_id": "akwcqkQmIxA",
+      "youtube_url": "https://youtu.be/akwcqkQmIxA",
+      "publish_at_local": "2026-12-02T21:00:00+03:00",
+      "publish_at_utc": "2026-12-02T18:00:00Z",
       "upload_status": "api_insert_confirmed",
       "private_recovery": false,
       "index": 1,
-      "title": "Britanya Adalarında en yüksek dağın yüksekliği kaç metredir?",
-      "narration": "Britanya Adalarında en yüksek dağın yüksekliği kaç metredir Doğru cevap bir bin dört yüz kırk beş metre Bu da Britanya Adaları içinde en yüksek zirvedir Zekanı Test Et kanalına abone ol",
-      "description": "Britanya Adalarında en yüksek dağın yüksekliği kaç metredir?\nbir bin dört yüz kırk beş metre Bu da Britanya Adaları içinde en yüksek zirvedir\n\nTahminini yorumlara yaz\n\n#shorts #dağlar #yükseklik",
-      "visual_query": "ben nevis mountain",
+      "title": "Númenor Orta Dünyada hangi denizde bulunuyordu?",
+      "narration": "Númenor Orta Dünyada hangi denizde bulunuyordu Doğru cevap Büyük Deniz Númenor Belegaer adlı büyük denizde Aman ve Orta Dünya arasında konumlanmıştı Zekanı Test Et kanalına abone ol",
+      "description": "Númenor Orta Dünyada hangi denizde bulunuyordu?\nBüyük Deniz Númenor Belegaer adlı büyük denizde Aman ve Orta Dünya arasında konumlanmıştı\n\nTahminini yorumlara yaz\n\n#shorts #coğrafya #mitoloji",
+      "visual_query": "middle earth map",
       "tags": [
         "Zekanı Test Et",
         "zeka sorusu",
@@ -22,9 +22,9 @@
       ],
       "video_path": "output/short_1.mp4",
       "source_headline": null,
-      "audience_bucket": "other",
+      "audience_bucket": "nature",
       "hook_style": "question_first",
-      "run_id": "46619671256",
+      "run_id": "46927119019",
       "processing_status": "readback_scope_unavailable"
     }
   ]
