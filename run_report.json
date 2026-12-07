@@ -1,10 +1,37 @@
 {
-  "run_id": "47721865689",
-  "generated_at": "2026-12-07T03:22:18.215150+03:00",
+  "run_id": "47734799759",
+  "generated_at": "2026-12-07T05:20:13.206204+03:00",
   "target_count": 3,
   "dry_run": false,
   "private_recovery": false,
   "complete": false,
-  "videos": [],
-  "errors": []
+  "videos": [
+    {
+      "video_id": "Mw08X0DRyzw",
+      "youtube_url": "https://youtu.be/Mw08X0DRyzw",
+      "publish_at_local": "2026-12-07T19:00:00+03:00",
+      "publish_at_utc": "2026-12-07T16:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "private_recovery": false,
+      "index": 1,
+      "title": "PETA hayvan hakları örgütü hangi yılda kurulmuştur?",
+      "narration": "PETA hayvan hakları örgütü hangi yılda kurulmuştur Doğru cevap bin doksan sekiz Kuruluş yılı bin doksan sekiz kurucuları Ingrid Newkirk ve Alex Pacheco Zekanı Test Et kanalına abone ol",
+      "description": "PETA hayvan hakları örgütü hangi yılda kurulmuştur?\nbin doksan sekiz Kuruluş yılı bin doksan sekiz kurucuları Ingrid Newkirk ve Alex Pacheco\n\nTahminini yorumlara yaz\n\n#shorts #peta #vegan",
+      "visual_query": "peta organization logo",
+      "tags": [
+        "Zekanı Test Et",
+        "zeka sorusu",
+        "mantık sorusu",
+        "dikkat testi",
+        "bilmece"
+      ],
+      "video_path": "output/short_1.mp4",
+      "source_headline": null,
+      "audience_bucket": "nature",
+      "hook_style": "question_first",
+      "run_id": "47734799759"
+    }
+  ],
+  "errors": [],
+  "daily_existing_count": 0
 }

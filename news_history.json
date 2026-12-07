@@ -2774,6 +2774,25 @@
       "audience_bucket": "nature",
       "hook_style": "question_first",
       "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "title": "PETA hayvan hakları örgütü hangi yılda kurulmuştur?",
+      "summary": "PETA hayvan hakları örgütü hangi yılda kurulmuştur?\nbin doksan sekiz Kuruluş yılı bin doksan sekiz kurucuları Ingrid Newkirk ve Alex Pacheco\n\nTahminini yorumlara yaz\n\n#shorts #peta #vegan",
+      "url": "quizdenede://0ce04a9b998f6b920afa11ab97d12978b85bd54e",
+      "source": "Groq Brain Teaser",
+      "published_at": "2026-12-07T05:22:08.458673+03:00",
+      "fingerprint": "0ce04a9b998f6b920afa11ab97d12978b85bd54e",
+      "viral_score": null,
+      "scheduled_slot": "19:00",
+      "youtube_url": "https://youtu.be/Mw08X0DRyzw",
+      "processed_at": "2026-12-07T05:22:35.792258+03:00",
+      "video_id": "Mw08X0DRyzw",
+      "publish_at_local": "2026-12-07T19:00:00+03:00",
+      "publish_at_utc": "2026-12-07T16:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "private_recovery": false,
+      "audience_bucket": "nature",
+      "hook_style": "question_first"
     }
   ],
   "processed_questions": [
@@ -4548,6 +4567,17 @@
       "used_at": "2026-12-02T19:42:31.406474+03:00",
       "youtube_url": "https://youtu.be/akwcqkQmIxA",
       "video_id": "akwcqkQmIxA"
+    },
+    {
+      "id": "0ce04a9b998f6b920afa11ab97d12978b85bd54e",
+      "topic": "hayvan hakları",
+      "source_id": "60857",
+      "question": "PETA hayvan hakları örgütü hangi yılda kurulmuştur?",
+      "answer": "bin doksan sekiz",
+      "explanation": "Kuruluş yılı bin doksan sekiz kurucuları Ingrid Newkirk ve Alex Pacheco",
+      "used_at": "2026-12-07T05:22:35.792325+03:00",
+      "youtube_url": "https://youtu.be/Mw08X0DRyzw",
+      "video_id": "Mw08X0DRyzw"
     }
   ]
 }
