@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-02T19:37:50.625335+03:00",
+  "generated_at": "2026-12-07T05:20:13.206204+03:00",
   "selected_news": [
     {
-      "title": "Númenor Orta Dünyada hangi denizde bulunuyordu?",
+      "title": "PETA hayvan hakları örgütü hangi yılda kurulmuştur?",
       "summary": "Sorunun cevabı ve kısa açıklaması aynı videoda verilir",
-      "url": "quizdenede://3e9e386b1e9537f28ea783321f852e6b37ea9bd2",
-      "query": "Orta Dünya coğrafyası",
+      "url": "quizdenede://0ce04a9b998f6b920afa11ab97d12978b85bd54e",
+      "query": "hayvan hakları",
       "source": "Groq Brain Teaser",
-      "published_at": "2026-12-02T19:42:08.139276+03:00",
-      "fingerprint": "3e9e386b1e9537f28ea783321f852e6b37ea9bd2",
+      "published_at": "2026-12-07T05:22:08.458673+03:00",
+      "fingerprint": "0ce04a9b998f6b920afa11ab97d12978b85bd54e",
       "quiz": {
-        "id": "3e9e386b1e9537f28ea783321f852e6b37ea9bd2",
-        "topic": "Orta Dünya coğrafyası",
-        "question": "Númenor Orta Dünyada hangi denizde bulunuyordu?",
-        "answer": "Büyük Deniz",
-        "explanation": "Númenor Belegaer adlı büyük denizde Aman ve Orta Dünya arasında konumlanmıştı",
-        "visual_query": "middle earth map",
-        "source_id": "46503631",
+        "id": "0ce04a9b998f6b920afa11ab97d12978b85bd54e",
+        "topic": "hayvan hakları",
+        "question": "PETA hayvan hakları örgütü hangi yılda kurulmuştur?",
+        "answer": "bin doksan sekiz",
+        "explanation": "Kuruluş yılı bin doksan sekiz kurucuları Ingrid Newkirk ve Alex Pacheco",
+        "visual_query": "peta organization logo",
+        "source_id": "60857",
         "hashtags": [
-          "coğrafya",
-          "mitoloji"
+          "peta",
+          "vegan"
         ],
         "reference_source": {
-          "id": "46503631",
-          "title": "Geography of Middle-earth",
-          "url": "https://en.wikipedia.org/wiki/Geography_of_Middle-earth",
-          "text": "The geography of Middle-earth encompasses the physical, political, and moral geography of J. R. R. Tolkien's fictional continent Middle-earth on the planet Arda, but widely taken to mean all of creation (Eä) as well as all of his writings about it. Arda was created as a flat world, incorporating a Western continent, Aman, which became the home of the godlike Valar, as well as Middle-earth. At the end of the First Age, the Western part of Middle-earth, Beleriand, was drowned in the War of Wrath. In the Second Age, a large island, Númenor, was created in the Great Sea, Belegaer, between Aman and Middle-earth; it was destroyed in a cataclysm near the end of the Second Age, in which Arda was remade as a spherical world, and Aman was removed so that Men could not reach it. In The Lord of the Rings, Middle-earth at the end of the Third Age is described as having free peoples, namely Men, Hobbits, Elves, and Dwarves in the West, opposed to peoples under the control of the Dark Lord Sauron in the East. Some commentators have seen this as implying a moral geography of Middle-earth. Tolkien scholars have traced many features of Middle-earth to literary sources such as Beowulf, the Poetic Edda, or the mythical Myrkviðr. They have in addition suggested real-world places such as Venice, Rome, and Constantinople/Byzantium as analogues of places in Middle-earth. The cartographer Karen Wynn Fonstad has created detailed thematic maps for Tolkien's major Middle-earth books, The Hobbit, The Lord of the Rings, and The Silmarillion."
+          "id": "60857",
+          "title": "People for the Ethical Treatment of Animals",
+          "url": "https://en.wikipedia.org/wiki/People_for_the_Ethical_Treatment_of_Animals",
+          "text": "People for the Ethical Treatment of Animals (PETA; PEE-tə) is an American animal rights and vegan non-profit organization based in Norfolk, Virginia, and originally led by Ingrid Newkirk, its co-founder. Founded in March 1980 by Newkirk and animal rights activist Alex Pacheco, the organization first gained attention in the summer of 1981 during what became known as the Silver Spring monkeys case. The organization opposes factory farming, fur farming, animal testing, and other activities it considers to be exploitation of animals. The organization's controversial campaigns have been credited with drawing media attention to animal rights issues, but have also been widely criticized for their disruptive nature. Its use of euthanasia has resulted in legal action and a response from Virginia lawmakers."
         }
       },
       "generation_mode": "prompt_first_v1",
-      "question_text": "Númenor Orta Dünyada hangi denizde bulunuyordu",
+      "question_text": "PETA hayvan hakları örgütü hangi yılda kurulmuştur",
       "hook_style": "question_first",
       "audience_bucket": "nature",
-      "spoken_text": "Númenor Orta Dünyada hangi denizde bulunuyordu Doğru cevap Büyük Deniz Númenor Belegaer adlı büyük denizde Aman ve Orta Dünya arasında konumlanmıştı Zekanı Test Et kanalına abone ol",
-      "tts_text": "Númenor Orta Dünyada hangi denizde bulunuyordu. Doğru cevap Büyük Deniz. Númenor Belegaer adlı büyük denizde Aman ve Orta Dünya arasında konumlanmıştı. Zekanı Test Et kanalına abone ol.",
-      "script": "Númenor Orta Dünyada hangi denizde bulunuyordu Doğru cevap Büyük Deniz Númenor Belegaer adlı büyük denizde Aman ve Orta Dünya arasında konumlanmıştı Zekanı Test Et kanalına abone ol"
+      "spoken_text": "PETA hayvan hakları örgütü hangi yılda kurulmuştur Doğru cevap bin doksan sekiz Kuruluş yılı bin doksan sekiz kurucuları Ingrid Newkirk ve Alex Pacheco Zekanı Test Et kanalına abone ol",
+      "tts_text": "PETA hayvan hakları örgütü hangi yılda kurulmuştur. Doğru cevap bin doksan sekiz. Kuruluş yılı bin doksan sekiz kurucuları Ingrid Newkirk ve Alex Pacheco. Zekanı Test Et kanalına abone ol.",
+      "script": "PETA hayvan hakları örgütü hangi yılda kurulmuştur Doğru cevap bin doksan sekiz Kuruluş yılı bin doksan sekiz kurucuları Ingrid Newkirk ve Alex Pacheco Zekanı Test Et kanalına abone ol"
     }
   ]
 }
