@@ -1,9 +1,28 @@
 {
-  "source_run": "47721865689",
-  "verified_at": "2026-12-07T00:23:36.816868+00:00",
-  "videos": [],
+  "source_run": "47734799759",
+  "verified_at": "2026-12-07T02:23:19.134518+00:00",
+  "videos": [
+    {
+      "index": 1,
+      "video_id": "Mw08X0DRyzw",
+      "youtube_url": "https://youtu.be/Mw08X0DRyzw",
+      "title": "PETA hayvan hakları örgütü hangi yılda kurulmuştur?",
+      "narration": "PETA hayvan hakları örgütü hangi yılda kurulmuştur Doğru cevap bin doksan sekiz Kuruluş yılı bin doksan sekiz kurucuları Ingrid Newkirk ve Alex Pacheco Zekanı Test Et kanalına abone ol",
+      "publish_at": "2026-12-07T16:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "processing_status": "readback_scope_unavailable",
+      "publication_status": "scheduled_wait",
+      "media_check": {
+        "duration": 17.8,
+        "width": 1080,
+        "height": 1920,
+        "audio_codec": "aac"
+      },
+      "preview": "maintenance/previews/Mw08X0DRyzw.jpg"
+    }
+  ],
   "errors": [],
-  "accepted_count": 0,
+  "accepted_count": 1,
   "processed_count": 0,
   "complete": false,
   "generation_errors": [],
