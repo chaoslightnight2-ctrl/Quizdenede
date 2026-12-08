@@ -1,13 +1,12 @@
 {
-  "source_run": "47916100757",
-  "verified_at": "2026-12-07T20:56:32.888894+00:00",
+  "source_run": "48006809977",
+  "verified_at": "2026-12-08T07:02:14.075543+00:00",
   "videos": [],
-  "errors": [
-    "No upload receipt report in source artifacts"
-  ],
+  "errors": [],
   "accepted_count": 0,
   "processed_count": 0,
   "complete": false,
+  "generation_errors": [],
   "target_count": 3,
   "published_count": 0,
   "accepted_complete": false
